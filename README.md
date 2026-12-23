@@ -96,16 +96,27 @@ Further information:
 
 [Industrial Marketing Resources](https://tavakolimkt.ir/)
 
-## 8. Repository Roadmap
+## 8. Documentation Library
 
-- [x] Initial framework overview
-- [ ] Marketing maturity documentation
-- [ ] Sales funnel diagnostic documentation
-- [ ] Industrial value architecture
-- [ ] Feedback regulation mechanisms
-- [ ] Measurement and performance indicators
-- [ ] Academic and professional references
-- [ ] Technical reports and research resources
+Explore the industrial marketing engineering framework through the following public documentation:
+
+| Documentation | Primary Focus | Status |
+|---|---|---|
+| [Marketing Maturity](marketing-maturity.md) | Organizational marketing capabilities | Available |
+| [Sales Funnel Diagnostics](sales-funnel-diagnostics.md) | Commercial performance and conversion constraints | Available |
+| [Value Architecture](value-architecture.md) | Customer value and economic differentiation | Available |
+| [Feedback Regulation](feedback-systems.md) | Performance feedback and organizational learning | Available |
+| [Academic References](REFERENCES.md) | Theoretical foundations and research literature | Available |
+
+### Future Development
+
+- [ ] Industrial marketing measurement frameworks
+- [ ] Technical reports and research publications
+- [ ] Industrial case studies
+- [ ] Practical implementation guidelines
+- [ ] Evidence-based framework evaluation
+
+This repository is maintained as an evolving professional and research resource.
 
 ## 9. Author
 
